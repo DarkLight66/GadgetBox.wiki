@@ -1,4 +1,4 @@
-The **Enchanted Polish** is a Hardmode consumable item that drops from Armored Skeletons and Blue Armored Bones, or can be rarely bought from the Traveling Merchant. On use, it grants the player the **Shiny Equipment** Buff, which makes equipment grant special effects depending on their prefix.
+The **Enchanted Polish** is a Hardmode consumable item that drops from Armored Skeletons and Blue Armored Bones, or can be rarely bought from the Traveling Merchant. On use, it grants the player the **Shiny Equipment** buff, which makes equipment grant special effects depending on their prefix.
 
 | In-game Icon |
 | :---: |
